@@ -1,0 +1,20 @@
+{
+  "name": "analytic_continuation",
+  "package": "analytic-continuation",
+  "version": "1.0.0",
+  "title": "مكتبة analytic_continuation — مكتبة analytic_continuation للغة APL للغة APL",
+  "description": "مكتبة analytic_continuation للغة APL. كلمات عربية للغة APL تلف حزمة analytic_continuation.",
+  "entry": "analytic_continuation_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "analytic-continuation"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "analytic_continuation"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-analytic_continuation"
+}
