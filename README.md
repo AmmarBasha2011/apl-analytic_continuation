@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة analytic_continuation للغة APL
 
 مكتبة analytic_continuation للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `analytic_continuation`.
